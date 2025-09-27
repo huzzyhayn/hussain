@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Novial Retails Project</title>
+    <meta name="description" content="Case study page of Novial Retails Project" />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* --- Additions to make Key Findings stand out --- */
+      .findings-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin-top: 1rem;
+      }
+
+      .finding-card {
+        background: #f5f7fa;
+        border-left: 5px solid #007acc;
+        padding: 1rem 1.2rem;
+        border-radius: 8px;
+        font-size: 1.15rem;
+        font-weight: 500;
+        line-height: 1.6;
+        transition: all 0.3s ease;
+      }
+
+      .finding-card:hover {
+        background: #eaf3fb;
+        transform: translateY(-4px);
+      }
+
+      .project-details__desc-para {
+        margin-bottom: 1.5rem;
+        font-size: 1.05rem;
+        line-height: 1.7;
+      }
+
+      .project-details__content-title {
+        margin-bottom: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header__content">
+        <div class="header__logo-container">
+          <div class="header__logo-img-cont">
+            <img
+              src="aso (8 of 21).jpg"
+              alt="Hussain Logo"
+              class="header__logo-img"
+            />
+          </div>
+          <span class="header__logo-sub">HUSSAIN HUSSAIN</span>
+        </div>
+        <div class="header__main">
+          <ul class="header__links">
+            <li class="header__link-wrapper">
+              <a href="./index.html" class="header__link">HOME</a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./index.html#about" class="header__link">About</a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./index.html#projects" class="header__link">Projects</a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./index.html#certifications" class="header__link">Certifications</a>
+            </li>
+            <li class="header__link-wrapper">
+              <a href="./index.html#contact" class="header__link">Contact</a>
+            </li>
+          </ul>
+          <div class="header__main-ham-menu-cont">
+            <img
+              src="./assets/svg/ham-menu.svg"
+              alt="hamburger menu"
+              class="header__main-ham-menu"
+            />
+            <img
+              src="./assets/svg/ham-menu-close.svg"
+              alt="hamburger menu close"
+              class="header__main-ham-menu-close d-none"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="project-cs-hero">
+      <div class="project-cs-hero__content">
+        <h1 class="heading-primary">Data Professional Survey Breakdown</h1>
+        <div class="project-cs-hero__info">
+          <p class="text-primary">
+            Survey analysis of 630 data professionals using Power BI
+          </p>
+        </div>
+        <div class="project-cs-hero__cta">
+          <a
+            href="https://medium.com/@HussainOmogbolahan/data-professional-survey-breakdown-using-power-bi-17a4124c9a40"
+            class="btn btn--bg"
+            target="_blank"
+            >Read Full Article</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT DETAILS -->
+    <section class="project-details">
+      <div class="main-container">
+        <div class="project-details__content">
+          <div class="project-details__showcase-img-cont">
+            <img
+              src="SURVERY DASHBOARD.png"
+              alt="Data Professional Survey Dashboard"
+              class="project-details__showcase-img"
+            />
+          </div>
+
+          <div class="project-details__content-main">
+            <!-- OVERVIEW -->
+            <div class="project-details__desc">
+              <h3 class="project-details__content-title">Project Overview</h3>
+              <p class="project-details__desc-para">
+                This project analyzed survey responses from 630 data
+                professionals worldwide. The dataset included demographics,
+                salaries, career satisfaction, and programming language
+                preferences. Data was cleaned in Power BI (splitting “Other”
+                categories, converting salary ranges into averages) and
+                transformed into an interactive dashboard.
+              </p>
+            </div>
+
+            <!-- KEY FINDINGS -->
+            <div class="project-details__findings">
+              <h3 class="project-details__content-title">Key Findings</h3>
+              <div class="findings-grid">
+                <div class="finding-card">
+                  🐍 Python was the most popular programming language.
+                </div>
+                <div class="finding-card">
+                  💰 Data Scientists earned the highest salaries, followed by
+                  Data Engineers.
+                </div>
+                <div class="finding-card">
+                  🚪 42% said breaking into data was “neither easy nor
+                  difficult”.
+                </div>
+                <div class="finding-card">
+                  ⚖️ Work-life balance scored higher than salary satisfaction.
+                </div>
+              </div>
+            </div>
+
+            <!-- TOOLS USED -->
+            <div class="project-details__tools-used">
+              <h3 class="project-details__content-title">Tools Used</h3>
+              <div class="skills">
+                <div class="skills__skill">Power BI</div>
+                <div class="skills__skill">CSV</div>
+                <div class="skills__skill">Data Cleaning</div>
+                <div class="skills__skill">Visualization</div>
+              </div>
+            </div>
+
+            <!-- LINKS -->
+            <div class="project-details__links">
+              <h3 class="project-details__content-title">See Project</h3>
+              <a
+                href="#"
+                class="btn btn--med btn--theme project-details__links-btn"
+                target="_blank"
+                >Dashboard Link</a
+              >
+              <a
+                href="#"
+                class="btn btn--med btn--theme-inv project-details__links-btn"
+                target="_blank"
+                >Code / Repo</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
